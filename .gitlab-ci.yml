@@ -1,0 +1,21 @@
+stages:
+  - install
+  - test
+
+install_dependencies:
+  stage: install
+  image: cypress/browsers:node18.16.0-chrome120-ff130
+  script:
+    - echo "Installing Node modules..."
+    - npm ci
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - node_modules/  # Optional cache to speed up installs
+
+run_cypress_tests:
+  stage: test
+  image: cypress/browsers:node18.16.0-chrome120-ff130
+  script:
+    - echo "Running Cypress tests..."
+    - npx cypress run
