@@ -1,23 +1,19 @@
 {
-  "name": "test",
+  "name": "practice-test-automation",
   "version": "1.0.0",
-  "description": "To make it easy for you to get started with GitLab, here's a list of recommended next steps.",
+  "description": "Automation tests for Practice Test Automation site",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cypress run --headless --browser chrome --config video=false,screenshotOnRunFailure=false"
   },
   "repository": {
     "type": "git",
     "url": "git+https://gitlab.com/krishkumarauc103033-group/practice-test-automation.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["cypress", "automation", "practice-test"],
+  "author": "KRISH KUMAR",
   "license": "ISC",
-  "bugs": {
-    "url": "https://gitlab.com/krishkumarauc103033-group/practice-test-automation/issues"
-  },
-  "homepage": "https://gitlab.com/krishkumarauc103033-group/practice-test-automation#readme",
   "devDependencies": {
-    "cypress": "^15.1.0"
+    "cypress": "^12.8.1"
   }
 }
